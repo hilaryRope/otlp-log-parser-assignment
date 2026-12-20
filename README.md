@@ -48,7 +48,7 @@ The service processes OTLP log records, extracts a configurable attribute from t
 ## Installation & Usage
 
 ### Prerequisites
-- Go 1.23
+- Go 1.26
 - Docker & Docker Compose (for containerized deployment)
 - Make (optional)
 
